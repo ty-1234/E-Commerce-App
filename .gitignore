@@ -1,0 +1,9 @@
+/vendor/
+.env
+/storage/logs/*.log
+/uploads/*
+!/uploads/.gitkeep
+/public/uploads/products/*
+!/public/uploads/products/.gitkeep
+/imports/product-images/*
+!/imports/product-images/.gitkeep
