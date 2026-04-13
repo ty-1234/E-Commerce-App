@@ -1,6 +1,7 @@
 # PHP E-Commerce App (MVP)
 
 A practical starter e-commerce app using PHP + MySQL.
+<img width="1914" height="909" alt="image" src="https://github.com/user-attachments/assets/402acbc7-6548-41fb-9ebf-2f49545937e8" />
 
 ## Features included
 - Product catalog with category filter, search, sorting, pagination
